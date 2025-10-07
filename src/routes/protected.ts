@@ -4,6 +4,7 @@ import { authenticate, requireRole, AuthRequest } from '../middleware/auth';
 const router = Router();
 
 router.get('/me', authenticate, (req: AuthRequest, res) => {
+  // trả về payload token (sub, role, email)
   res.json({ user: req.user });
 });
 
