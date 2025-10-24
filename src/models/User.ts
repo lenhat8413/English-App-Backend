@@ -6,14 +6,16 @@ export interface IUser extends Document {
   role?: string;
   nickname?: string;
   createdAt?: Date;
+  lastLogin?: Date;
 }
 
 const UserSchema = new Schema<IUser>({
   email: { type: String, required: true, unique: true },
   passwordHash: { type: String, required: true },
-  role: { type: String, default: 'USER' },
+  role: { type: String, enum: ['ADMIN', 'TEACHER', 'STUDENT'], default: 'STUDENT' },
   nickname: { type: String },
   createdAt: { type: Date, default: Date.now },
+  lastLogin: { type: Date },
 });
 
 export default mongoose.models.User || mongoose.model<IUser>('User', UserSchema);

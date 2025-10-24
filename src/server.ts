@@ -3,6 +3,8 @@ dotenv.config();
 
 import path from 'path';
 import express from 'express';
+import { createServer } from 'http';
+import { Server as SocketIOServer } from 'socket.io';
 import app from './app';
 import { connectDB, disconnectDB } from './config/db';
 
@@ -20,8 +22,44 @@ async function start() {
 
   app.use('/uploads', express.static(path.resolve(process.cwd(), 'uploads')));
 
-  const server = app.listen(port, host, () => {
-    console.log(`API listening on http://${host}:${port}`);
+  // Create HTTP server
+  const server = createServer(app);
+  
+  // Initialize Socket.io
+  const io = new SocketIOServer(server, {
+    cors: {
+      origin: "*", // Allow all origins for development
+      methods: ["GET", "POST"]
+    }
+  });
+
+  // Make io available to routes
+  app.set('io', io);
+
+  // Socket.io connection handling
+  io.on('connection', (socket) => {
+    console.log(`🔌 Client connected: ${socket.id}`);
+
+    // Handle user joining their room
+    socket.on('join', (userId) => {
+      socket.join(userId);
+      console.log(`👤 User ${userId} joined room`);
+    });
+
+    // Handle user leaving their room
+    socket.on('leave', (userId) => {
+      socket.leave(userId);
+      console.log(`👤 User ${userId} left room`);
+    });
+
+    socket.on('disconnect', () => {
+      console.log(`🔌 Client disconnected: ${socket.id}`);
+    });
+  });
+
+  server.listen(port, host, () => {
+    console.log(`🚀 API listening on http://${host}:${port}`);
+    console.log(`🔌 Socket.io server ready`);
   });
 
   const shutdown = async (signal?: string) => {

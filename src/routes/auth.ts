@@ -15,6 +15,12 @@ router.post('/login', login);
 router.post('/register', register);
 
 /**
+ * Refresh token
+ * body: { refreshToken }
+ */
+router.post('/refresh', refresh);
+
+/**
  * Refresh token (stateless demo)
  * body: { refreshToken }
  */

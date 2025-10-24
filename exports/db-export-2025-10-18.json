@@ -1,0 +1,1954 @@
+{
+  "metadata": {
+    "exportDate": "2025-10-18T15:46:04.962Z",
+    "databaseName": "english-app",
+    "version": "1.0.0",
+    "totalRecords": 128
+  },
+  "collections": {
+    "users": [
+      {
+        "_id": "68f3123b6ff01544f592b8fd",
+        "email": "admin@example.com",
+        "passwordHash": "$2a$10$FLJN2STI6Gfjz9Rtp0/R/e6YXUustEtb/ydfNfJ1B6M.j2Kqy6Wri",
+        "role": "ADMIN",
+        "nickname": "Admin",
+        "createdAt": "2025-10-18T04:06:19.762Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b8ff",
+        "email": "teacher@example.com",
+        "passwordHash": "$2a$10$gNml4YDVhICtJ2pUaLEafel1kN4aYffyrPUvFnBpwtytx5fCsroZe",
+        "role": "TEACHER",
+        "nickname": "Teacher",
+        "createdAt": "2025-10-18T04:06:19.777Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f314afab70ee41d9991412",
+        "email": "lenhat8413@gmail.com",
+        "passwordHash": "$2a$10$JIP9hIRkNGSzdJLcSNbjJ.kd.4m.Tt5FGuqfp9X/eL5KWgOC6L8YG",
+        "role": "STUDENT",
+        "nickname": "Lenhat",
+        "createdAt": "2025-10-18T04:16:47.755Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f37d1ebb934ca409c50ec8",
+        "email": "student@example.com",
+        "passwordHash": "$2a$10$d9hM5KrHrhPn16.eetIwL.ClR.VKjh8QDWyadbVcbVe6212m7KsmO",
+        "role": "STUDENT",
+        "nickname": "Test Student",
+        "createdAt": "2025-10-18T11:42:22.620Z",
+        "__v": 0
+      }
+    ],
+    "lessons": [
+      {
+        "_id": "68f36c65d9f25d6bfcfa0fec",
+        "title": "Basic Greetings",
+        "description": "Learn basic greetings",
+        "level": 1,
+        "order": 1,
+        "isUnlocked": true,
+        "isCompleted": false,
+        "components": {
+          "reading": {
+            "content": "This is a reading exercise for Basic Greetings.",
+            "highlightedWords": [
+              {
+                "word": "essential",
+                "startIndex": 50,
+                "endIndex": 59,
+                "contextTranslation": "cần thiết",
+                "wordType": "adjective",
+                "examples": [],
+                "_id": "68f36c65d9f25d6bfcfa0fee"
+              }
+            ],
+            "contextualTranslationEnabled": true,
+            "manualTranslationEnabled": true,
+            "_id": "68f36c65d9f25d6bfcfa0fed"
+          },
+          "listening": {
+            "audioUrl": "https://example.com/audio.mp3",
+            "exerciseType": "dialogue_understanding",
+            "questions": [
+              {
+                "type": "multiple_choice",
+                "question": "What is the main topic of Basic Greetings?",
+                "options": [
+                  "Option A",
+                  "Option B",
+                  "Option C",
+                  "Option D"
+                ],
+                "correctAnswer": "Option A",
+                "explanation": "This is a sample question.",
+                "difficulty": "medium",
+                "_id": "68f36c65d9f25d6bfcfa0ff0"
+              }
+            ],
+            "_id": "68f36c65d9f25d6bfcfa0fef"
+          },
+          "quiz": {
+            "questions": [
+              {
+                "type": "multiple_choice",
+                "question": "What is the main focus of Basic Greetings?",
+                "context": "In this lesson about Basic Greetings, students will learn...",
+                "options": [
+                  "Vocabulary",
+                  "Grammar",
+                  "Pronunciation",
+                  "All of the above"
+                ],
+                "correctAnswer": "All of the above",
+                "alternatives": [
+                  "Everything",
+                  "All topics"
+                ],
+                "explanation": "This lesson covers multiple aspects of English learning.",
+                "hint": "Think about what a comprehensive lesson would include.",
+                "difficulty": "medium",
+                "_id": "68f36c65d9f25d6bfcfa0ff2"
+              }
+            ],
+            "passingScore": 80,
+            "timeLimit": 10,
+            "_id": "68f36c65d9f25d6bfcfa0ff1"
+          }
+        },
+        "requiredScore": 80,
+        "unlockNextLesson": true,
+        "createdAt": "2025-10-18T10:31:01.431Z",
+        "updatedAt": "2025-10-18T14:54:25.707Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f36c65d9f25d6bfcfa0ff5",
+        "title": "Numbers & Colors",
+        "description": "Learn numbers and colors",
+        "level": 1,
+        "order": 2,
+        "isUnlocked": true,
+        "isCompleted": false,
+        "components": {
+          "reading": {
+            "content": "This is a reading exercise for Numbers & Colors.",
+            "highlightedWords": [
+              {
+                "word": "essential",
+                "startIndex": 50,
+                "endIndex": 59,
+                "contextTranslation": "cần thiết",
+                "wordType": "adjective",
+                "examples": [],
+                "_id": "68f36c65d9f25d6bfcfa0ff7"
+              }
+            ],
+            "contextualTranslationEnabled": true,
+            "manualTranslationEnabled": true,
+            "_id": "68f36c65d9f25d6bfcfa0ff6"
+          },
+          "listening": {
+            "audioUrl": "https://example.com/audio.mp3",
+            "exerciseType": "dialogue_understanding",
+            "questions": [
+              {
+                "type": "multiple_choice",
+                "question": "What is the main topic of Numbers & Colors?",
+                "options": [
+                  "Option A",
+                  "Option B",
+                  "Option C",
+                  "Option D"
+                ],
+                "correctAnswer": "Option A",
+                "explanation": "This is a sample question.",
+                "difficulty": "medium",
+                "_id": "68f36c65d9f25d6bfcfa0ff9"
+              }
+            ],
+            "_id": "68f36c65d9f25d6bfcfa0ff8"
+          },
+          "quiz": {
+            "questions": [
+              {
+                "type": "multiple_choice",
+                "question": "What is the main focus of Numbers & Colors?",
+                "context": "In this lesson about Numbers & Colors, students will learn...",
+                "options": [
+                  "Vocabulary",
+                  "Grammar",
+                  "Pronunciation",
+                  "All of the above"
+                ],
+                "correctAnswer": "All of the above",
+                "alternatives": [
+                  "Everything",
+                  "All topics"
+                ],
+                "explanation": "This lesson covers multiple aspects of English learning.",
+                "hint": "Think about what a comprehensive lesson would include.",
+                "difficulty": "medium",
+                "_id": "68f36c65d9f25d6bfcfa0ffb"
+              }
+            ],
+            "passingScore": 80,
+            "timeLimit": 10,
+            "_id": "68f36c65d9f25d6bfcfa0ffa"
+          }
+        },
+        "requiredScore": 80,
+        "unlockNextLesson": true,
+        "createdAt": "2025-10-18T10:31:01.487Z",
+        "updatedAt": "2025-10-18T10:31:01.497Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f36c65d9f25d6bfcfa0ffd",
+        "title": "Daily Routines",
+        "description": "Learn daily activities",
+        "level": 2,
+        "order": 1,
+        "isUnlocked": true,
+        "isCompleted": false,
+        "components": {
+          "reading": {
+            "content": "This is a reading exercise for Daily Routines.",
+            "highlightedWords": [
+              {
+                "word": "essential",
+                "startIndex": 50,
+                "endIndex": 59,
+                "contextTranslation": "cần thiết",
+                "wordType": "adjective",
+                "examples": [],
+                "_id": "68f36c65d9f25d6bfcfa0fff"
+              }
+            ],
+            "contextualTranslationEnabled": true,
+            "manualTranslationEnabled": true,
+            "_id": "68f36c65d9f25d6bfcfa0ffe"
+          },
+          "listening": {
+            "audioUrl": "https://example.com/audio.mp3",
+            "exerciseType": "dialogue_understanding",
+            "questions": [
+              {
+                "type": "multiple_choice",
+                "question": "What is the main topic of Daily Routines?",
+                "options": [
+                  "Option A",
+                  "Option B",
+                  "Option C",
+                  "Option D"
+                ],
+                "correctAnswer": "Option A",
+                "explanation": "This is a sample question.",
+                "difficulty": "medium",
+                "_id": "68f36c65d9f25d6bfcfa1001"
+              }
+            ],
+            "_id": "68f36c65d9f25d6bfcfa1000"
+          },
+          "quiz": {
+            "questions": [
+              {
+                "type": "multiple_choice",
+                "question": "What is the main focus of Daily Routines?",
+                "context": "In this lesson about Daily Routines, students will learn...",
+                "options": [
+                  "Vocabulary",
+                  "Grammar",
+                  "Pronunciation",
+                  "All of the above"
+                ],
+                "correctAnswer": "All of the above",
+                "alternatives": [
+                  "Everything",
+                  "All topics"
+                ],
+                "explanation": "This lesson covers multiple aspects of English learning.",
+                "hint": "Think about what a comprehensive lesson would include.",
+                "difficulty": "medium",
+                "_id": "68f36c65d9f25d6bfcfa1003"
+              }
+            ],
+            "passingScore": 80,
+            "timeLimit": 10,
+            "_id": "68f36c65d9f25d6bfcfa1002"
+          }
+        },
+        "requiredScore": 80,
+        "unlockNextLesson": true,
+        "createdAt": "2025-10-18T10:31:01.525Z",
+        "updatedAt": "2025-10-18T10:31:01.529Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f36c65d9f25d6bfcfa1007",
+        "title": "Food & Shopping",
+        "description": "Learn food vocabulary",
+        "level": 2,
+        "order": 2,
+        "isUnlocked": true,
+        "isCompleted": false,
+        "components": {
+          "reading": {
+            "content": "This is a reading exercise for Food & Shopping.",
+            "highlightedWords": [
+              {
+                "word": "essential",
+                "startIndex": 50,
+                "endIndex": 59,
+                "contextTranslation": "cần thiết",
+                "wordType": "adjective",
+                "examples": [],
+                "_id": "68f36c65d9f25d6bfcfa1009"
+              }
+            ],
+            "contextualTranslationEnabled": true,
+            "manualTranslationEnabled": true,
+            "_id": "68f36c65d9f25d6bfcfa1008"
+          },
+          "listening": {
+            "audioUrl": "https://example.com/audio.mp3",
+            "exerciseType": "dialogue_understanding",
+            "questions": [
+              {
+                "type": "multiple_choice",
+                "question": "What is the main topic of Food & Shopping?",
+                "options": [
+                  "Option A",
+                  "Option B",
+                  "Option C",
+                  "Option D"
+                ],
+                "correctAnswer": "Option A",
+                "explanation": "This is a sample question.",
+                "difficulty": "medium",
+                "_id": "68f36c65d9f25d6bfcfa100b"
+              }
+            ],
+            "_id": "68f36c65d9f25d6bfcfa100a"
+          },
+          "quiz": {
+            "questions": [
+              {
+                "type": "multiple_choice",
+                "question": "What is the main focus of Food & Shopping?",
+                "context": "In this lesson about Food & Shopping, students will learn...",
+                "options": [
+                  "Vocabulary",
+                  "Grammar",
+                  "Pronunciation",
+                  "All of the above"
+                ],
+                "correctAnswer": "All of the above",
+                "alternatives": [
+                  "Everything",
+                  "All topics"
+                ],
+                "explanation": "This lesson covers multiple aspects of English learning.",
+                "hint": "Think about what a comprehensive lesson would include.",
+                "difficulty": "medium",
+                "_id": "68f36c65d9f25d6bfcfa100d"
+              }
+            ],
+            "passingScore": 80,
+            "timeLimit": 10,
+            "_id": "68f36c65d9f25d6bfcfa100c"
+          }
+        },
+        "requiredScore": 80,
+        "unlockNextLesson": true,
+        "createdAt": "2025-10-18T10:31:01.560Z",
+        "updatedAt": "2025-10-18T10:31:01.563Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f37be6d4c71abc6f1379a7",
+        "title": "Sample Lesson",
+        "description": "This is a sample lesson for testing",
+        "level": 1,
+        "order": 1,
+        "isUnlocked": true,
+        "isCompleted": false,
+        "components": {
+          "reading": {
+            "content": "This is a sample reading content for testing purposes.",
+            "highlightedWords": [
+              {
+                "word": "sample",
+                "startIndex": 10,
+                "endIndex": 16,
+                "contextTranslation": "mẫu",
+                "wordType": "noun",
+                "examples": [],
+                "_id": "68f37be6d4c71abc6f1379a9"
+              }
+            ],
+            "contextualTranslationEnabled": true,
+            "manualTranslationEnabled": true,
+            "_id": "68f37be6d4c71abc6f1379a8"
+          },
+          "listening": {
+            "audioUrl": "https://example.com/sample-audio.mp3",
+            "exerciseType": "dialogue_understanding",
+            "questions": [
+              {
+                "type": "multiple_choice",
+                "question": "What is this lesson about?",
+                "options": [
+                  "Sample content",
+                  "Advanced topics",
+                  "Basic grammar",
+                  "Vocabulary"
+                ],
+                "correctAnswer": "Sample content",
+                "explanation": "This lesson covers sample content for testing.",
+                "difficulty": "medium",
+                "_id": "68f37be6d4c71abc6f1379ab"
+              }
+            ],
+            "_id": "68f37be6d4c71abc6f1379aa"
+          },
+          "quiz": {
+            "questions": [
+              {
+                "type": "multiple_choice",
+                "question": "What is the main purpose of this lesson?",
+                "context": "This lesson is designed for testing the application functionality.",
+                "options": [
+                  "Learning",
+                  "Testing",
+                  "Teaching",
+                  "Practicing"
+                ],
+                "correctAnswer": "Testing",
+                "alternatives": [
+                  "Evaluation",
+                  "Assessment"
+                ],
+                "explanation": "This lesson is primarily for testing purposes.",
+                "hint": "Think about the context of the lesson.",
+                "difficulty": "medium",
+                "_id": "68f37be6d4c71abc6f1379ad"
+              }
+            ],
+            "passingScore": 80,
+            "timeLimit": 10,
+            "_id": "68f37be6d4c71abc6f1379ac"
+          }
+        },
+        "requiredScore": 80,
+        "unlockNextLesson": true,
+        "createdAt": "2025-10-18T11:37:10.864Z",
+        "updatedAt": "2025-10-18T11:37:10.880Z",
+        "__v": 0
+      }
+    ],
+    "vocabulary": [
+      {
+        "_id": "68f3123b6ff01544f592b903",
+        "word": "hello",
+        "meaning": "xin chào",
+        "example": "Hello, how are you?",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.787Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b904",
+        "word": "goodbye",
+        "meaning": "tạm biệt",
+        "example": "Goodbye, see you tomorrow!",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.787Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b905",
+        "word": "please",
+        "meaning": "làm ơn",
+        "example": "Please help me.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.787Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b906",
+        "word": "thank you",
+        "meaning": "cảm ơn",
+        "example": "Thank you for your help.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.788Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b907",
+        "word": "sorry",
+        "meaning": "xin lỗi",
+        "example": "Sorry, I am late.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.788Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b908",
+        "word": "yes",
+        "meaning": "có",
+        "example": "Yes, I understand.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.788Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b909",
+        "word": "no",
+        "meaning": "không",
+        "example": "No, thank you.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.788Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b90a",
+        "word": "help",
+        "meaning": "giúp đỡ",
+        "example": "Can you help me?",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.789Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b90b",
+        "word": "water",
+        "meaning": "nước",
+        "example": "I need some water.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.789Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b90c",
+        "word": "food",
+        "meaning": "thức ăn",
+        "example": "The food is delicious.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.789Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b90d",
+        "word": "family",
+        "meaning": "gia đình",
+        "example": "I love my family.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.789Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b90e",
+        "word": "mother",
+        "meaning": "mẹ",
+        "example": "My mother is kind.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.789Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b90f",
+        "word": "father",
+        "meaning": "bố",
+        "example": "My father works hard.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.790Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b910",
+        "word": "brother",
+        "meaning": "anh/em trai",
+        "example": "I have a brother.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.790Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b911",
+        "word": "sister",
+        "meaning": "chị/em gái",
+        "example": "My sister is beautiful.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.790Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b912",
+        "word": "friend",
+        "meaning": "bạn bè",
+        "example": "She is my best friend.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.790Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b913",
+        "word": "teacher",
+        "meaning": "giáo viên",
+        "example": "The teacher is patient.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.790Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b914",
+        "word": "student",
+        "meaning": "học sinh",
+        "example": "I am a student.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.790Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b915",
+        "word": "doctor",
+        "meaning": "bác sĩ",
+        "example": "The doctor is helpful.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.790Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b916",
+        "word": "nurse",
+        "meaning": "y tá",
+        "example": "The nurse is caring.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.790Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b917",
+        "word": "one",
+        "meaning": "một",
+        "example": "I have one book.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.790Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b918",
+        "word": "two",
+        "meaning": "hai",
+        "example": "There are two cats.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.790Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b919",
+        "word": "three",
+        "meaning": "ba",
+        "example": "I see three birds.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.790Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b91a",
+        "word": "four",
+        "meaning": "bốn",
+        "example": "Four people are here.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.791Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b91b",
+        "word": "five",
+        "meaning": "năm",
+        "example": "Five minutes left.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.791Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b91c",
+        "word": "six",
+        "meaning": "sáu",
+        "example": "Six apples on the table.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.791Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b91d",
+        "word": "seven",
+        "meaning": "bảy",
+        "example": "Seven days in a week.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.791Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b91e",
+        "word": "eight",
+        "meaning": "tám",
+        "example": "Eight o'clock in the morning.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.791Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b91f",
+        "word": "nine",
+        "meaning": "chín",
+        "example": "Nine students in class.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.791Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b920",
+        "word": "ten",
+        "meaning": "mười",
+        "example": "Ten fingers on my hands.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.791Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b921",
+        "word": "red",
+        "meaning": "màu đỏ",
+        "example": "The apple is red.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.791Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b922",
+        "word": "blue",
+        "meaning": "màu xanh dương",
+        "example": "The sky is blue.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.791Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b923",
+        "word": "green",
+        "meaning": "màu xanh lá",
+        "example": "The grass is green.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.791Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b924",
+        "word": "yellow",
+        "meaning": "màu vàng",
+        "example": "The sun is yellow.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.792Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b925",
+        "word": "black",
+        "meaning": "màu đen",
+        "example": "The cat is black.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.792Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b926",
+        "word": "white",
+        "meaning": "màu trắng",
+        "example": "The snow is white.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.792Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b927",
+        "word": "orange",
+        "meaning": "màu cam",
+        "example": "The orange is orange.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.792Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b928",
+        "word": "purple",
+        "meaning": "màu tím",
+        "example": "The flower is purple.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.792Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b929",
+        "word": "pink",
+        "meaning": "màu hồng",
+        "example": "The rose is pink.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.793Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b92a",
+        "word": "brown",
+        "meaning": "màu nâu",
+        "example": "The tree is brown.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.793Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b92b",
+        "word": "cat",
+        "meaning": "con mèo",
+        "example": "The cat is sleeping.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.793Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b92c",
+        "word": "dog",
+        "meaning": "con chó",
+        "example": "The dog is playing.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.793Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b92d",
+        "word": "bird",
+        "meaning": "con chim",
+        "example": "The bird is flying.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.793Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b92e",
+        "word": "fish",
+        "meaning": "con cá",
+        "example": "The fish is swimming.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.794Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b92f",
+        "word": "horse",
+        "meaning": "con ngựa",
+        "example": "The horse is running.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.794Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b930",
+        "word": "cow",
+        "meaning": "con bò",
+        "example": "The cow is eating grass.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.794Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b931",
+        "word": "pig",
+        "meaning": "con lợn",
+        "example": "The pig is in the farm.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.794Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b932",
+        "word": "chicken",
+        "meaning": "con gà",
+        "example": "The chicken lays eggs.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.794Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b933",
+        "word": "duck",
+        "meaning": "con vịt",
+        "example": "The duck is swimming.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.794Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b934",
+        "word": "rabbit",
+        "meaning": "con thỏ",
+        "example": "The rabbit is hopping.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.794Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b935",
+        "word": "apple",
+        "meaning": "quả táo",
+        "example": "I eat an apple.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.794Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b936",
+        "word": "banana",
+        "meaning": "quả chuối",
+        "example": "The banana is yellow.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.794Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b937",
+        "word": "bread",
+        "meaning": "bánh mì",
+        "example": "I buy some bread.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.794Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b938",
+        "word": "milk",
+        "meaning": "sữa",
+        "example": "I drink milk.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.794Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b939",
+        "word": "coffee",
+        "meaning": "cà phê",
+        "example": "I like coffee.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.794Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b93a",
+        "word": "tea",
+        "meaning": "trà",
+        "example": "Green tea is healthy.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.795Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b93b",
+        "word": "rice",
+        "meaning": "cơm",
+        "example": "Rice is delicious.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.795Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b93c",
+        "word": "meat",
+        "meaning": "thịt",
+        "example": "I eat meat.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.795Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b93d",
+        "word": "vegetable",
+        "meaning": "rau củ",
+        "example": "Vegetables are healthy.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.795Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b93e",
+        "word": "fruit",
+        "meaning": "trái cây",
+        "example": "I love fruit.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.795Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b93f",
+        "word": "morning",
+        "meaning": "buổi sáng",
+        "example": "Good morning!",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.795Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b940",
+        "word": "afternoon",
+        "meaning": "buổi chiều",
+        "example": "Good afternoon!",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.795Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b941",
+        "word": "evening",
+        "meaning": "buổi tối",
+        "example": "Good evening!",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.795Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b942",
+        "word": "night",
+        "meaning": "đêm",
+        "example": "Good night!",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.795Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b943",
+        "word": "today",
+        "meaning": "hôm nay",
+        "example": "Today is Monday.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.795Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b944",
+        "word": "tomorrow",
+        "meaning": "ngày mai",
+        "example": "See you tomorrow.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.795Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b945",
+        "word": "yesterday",
+        "meaning": "hôm qua",
+        "example": "Yesterday was Sunday.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.795Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b946",
+        "word": "week",
+        "meaning": "tuần",
+        "example": "Seven days in a week.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.796Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b947",
+        "word": "month",
+        "meaning": "tháng",
+        "example": "Twelve months in a year.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.796Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b948",
+        "word": "year",
+        "meaning": "năm",
+        "example": "Happy New Year!",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.796Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b949",
+        "word": "head",
+        "meaning": "đầu",
+        "example": "My head hurts.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.796Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b94a",
+        "word": "eye",
+        "meaning": "mắt",
+        "example": "I have two eyes.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.796Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b94b",
+        "word": "nose",
+        "meaning": "mũi",
+        "example": "I smell with my nose.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.796Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b94c",
+        "word": "mouth",
+        "meaning": "miệng",
+        "example": "I eat with my mouth.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.796Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b94d",
+        "word": "ear",
+        "meaning": "tai",
+        "example": "I hear with my ears.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.796Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b94e",
+        "word": "hand",
+        "meaning": "tay",
+        "example": "I write with my hand.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.796Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b94f",
+        "word": "foot",
+        "meaning": "chân",
+        "example": "I walk with my feet.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.796Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b950",
+        "word": "heart",
+        "meaning": "tim",
+        "example": "My heart beats fast.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.796Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b951",
+        "word": "back",
+        "meaning": "lưng",
+        "example": "My back is sore.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.796Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b952",
+        "word": "leg",
+        "meaning": "chân",
+        "example": "I run with my legs.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.796Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b953",
+        "word": "house",
+        "meaning": "nhà",
+        "example": "I live in a house.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.797Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b954",
+        "word": "room",
+        "meaning": "phòng",
+        "example": "My room is clean.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.797Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b955",
+        "word": "door",
+        "meaning": "cửa",
+        "example": "Open the door.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.797Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b956",
+        "word": "window",
+        "meaning": "cửa sổ",
+        "example": "Look out the window.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.797Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b957",
+        "word": "table",
+        "meaning": "bàn",
+        "example": "The table is big.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.797Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b958",
+        "word": "chair",
+        "meaning": "ghế",
+        "example": "Sit on the chair.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.797Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b959",
+        "word": "bed",
+        "meaning": "giường",
+        "example": "I sleep on the bed.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.797Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b95a",
+        "word": "kitchen",
+        "meaning": "bếp",
+        "example": "I cook in the kitchen.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.797Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b95b",
+        "word": "bathroom",
+        "meaning": "phòng tắm",
+        "example": "I wash in the bathroom.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.797Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b95c",
+        "word": "garden",
+        "meaning": "vườn",
+        "example": "The garden is beautiful.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.797Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b95d",
+        "word": "school",
+        "meaning": "trường học",
+        "example": "I go to school.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.797Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b95e",
+        "word": "book",
+        "meaning": "sách",
+        "example": "I read a book.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.797Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b95f",
+        "word": "pen",
+        "meaning": "bút",
+        "example": "I write with a pen.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.797Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b960",
+        "word": "pencil",
+        "meaning": "bút chì",
+        "example": "I draw with a pencil.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.798Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b961",
+        "word": "paper",
+        "meaning": "giấy",
+        "example": "I write on paper.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.798Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b962",
+        "word": "computer",
+        "meaning": "máy tính",
+        "example": "I use a computer.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.798Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b963",
+        "word": "phone",
+        "meaning": "điện thoại",
+        "example": "I call with my phone.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.798Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b964",
+        "word": "car",
+        "meaning": "xe hơi",
+        "example": "I drive a car.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.798Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b965",
+        "word": "bus",
+        "meaning": "xe buýt",
+        "example": "I take the bus.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.798Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b966",
+        "word": "bike",
+        "meaning": "xe đạp",
+        "example": "I ride my bike.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.798Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b967",
+        "word": "sun",
+        "meaning": "mặt trời",
+        "example": "The sun is bright.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.798Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b968",
+        "word": "moon",
+        "meaning": "mặt trăng",
+        "example": "The moon is beautiful.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.799Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b969",
+        "word": "rain",
+        "meaning": "mưa",
+        "example": "It is raining.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.799Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b96a",
+        "word": "snow",
+        "meaning": "tuyết",
+        "example": "The snow is white.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.799Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b96b",
+        "word": "wind",
+        "meaning": "gió",
+        "example": "The wind is strong.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.799Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b96c",
+        "word": "tree",
+        "meaning": "cây",
+        "example": "The tree is tall.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.799Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b96d",
+        "word": "flower",
+        "meaning": "hoa",
+        "example": "The flower is pretty.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.800Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b96e",
+        "word": "grass",
+        "meaning": "cỏ",
+        "example": "The grass is green.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.800Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b96f",
+        "word": "mountain",
+        "meaning": "núi",
+        "example": "The mountain is high.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.800Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3123b6ff01544f592b970",
+        "word": "river",
+        "meaning": "sông",
+        "example": "The river is long.",
+        "level": "A1",
+        "createdAt": "2025-10-18T04:06:19.800Z",
+        "__v": 0
+      }
+    ],
+    "quizzes": [],
+    "videos": [
+      {
+        "_id": "68f36c65d9f25d6bfcfa100f",
+        "title": "Hello! Nice to Meet You",
+        "description": "Learn basic greetings and introductions",
+        "lesson": "68f36c65d9f25d6bfcfa0fec",
+        "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+        "thumbnailUrl": "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+        "duration": 180,
+        "subtitles": [
+          {
+            "startTime": 0,
+            "endTime": 5,
+            "text": "Hello, my name is Sarah.",
+            "translation": "Xin chào, tôi tên là Sarah.",
+            "_id": "68f36c65d9f25d6bfcfa1010"
+          },
+          {
+            "startTime": 5,
+            "endTime": 10,
+            "text": "Nice to meet you!",
+            "translation": "Rất vui được gặp bạn!",
+            "_id": "68f36c65d9f25d6bfcfa1011"
+          },
+          {
+            "startTime": 10,
+            "endTime": 15,
+            "text": "How are you today?",
+            "translation": "Hôm nay bạn thế nào?",
+            "_id": "68f36c65d9f25d6bfcfa1012"
+          },
+          {
+            "startTime": 15,
+            "endTime": 20,
+            "text": "I'm fine, thank you.",
+            "translation": "Tôi khỏe, cảm ơn bạn.",
+            "_id": "68f36c65d9f25d6bfcfa1013"
+          },
+          {
+            "startTime": 20,
+            "endTime": 25,
+            "text": "What's your name?",
+            "translation": "Tên bạn là gì?",
+            "_id": "68f36c65d9f25d6bfcfa1014"
+          },
+          {
+            "startTime": 25,
+            "endTime": 30,
+            "text": "My name is John.",
+            "translation": "Tên tôi là John.",
+            "_id": "68f36c65d9f25d6bfcfa1015"
+          }
+        ],
+        "wordDefinitions": [
+          {
+            "word": "hello",
+            "pronunciation": {
+              "us": "/həˈloʊ/",
+              "uk": "/həˈləʊ/"
+            },
+            "definitions": [
+              {
+                "partOfSpeech": "exclamation",
+                "meaning": "Xin chào",
+                "example": "Hello, how are you?",
+                "_id": "68f36c65d9f25d6bfcfa1017"
+              }
+            ],
+            "cefrLevel": "A1",
+            "difficulty": "easy",
+            "_id": "68f36c65d9f25d6bfcfa1016"
+          },
+          {
+            "word": "nice",
+            "pronunciation": {
+              "us": "/naɪs/",
+              "uk": "/naɪs/"
+            },
+            "definitions": [
+              {
+                "partOfSpeech": "adjective",
+                "meaning": "Tốt, đẹp, dễ chịu",
+                "example": "It's a nice day today.",
+                "_id": "68f36c65d9f25d6bfcfa1019"
+              }
+            ],
+            "cefrLevel": "A1",
+            "difficulty": "easy",
+            "_id": "68f36c65d9f25d6bfcfa1018"
+          }
+        ],
+        "isActive": true,
+        "order": 0,
+        "createdAt": "2025-10-18T10:31:01.598Z",
+        "updatedAt": "2025-10-18T10:31:01.607Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f36c65d9f25d6bfcfa101b",
+        "title": "What's Your Name?",
+        "description": "Practice asking and answering about names",
+        "lesson": "68f36c65d9f25d6bfcfa0ff5",
+        "videoUrl": "https://www.youtube.com/watch?v=9bZkp7q19f0",
+        "thumbnailUrl": "https://img.youtube.com/vi/9bZkp7q19f0/maxresdefault.jpg",
+        "duration": 240,
+        "subtitles": [
+          {
+            "startTime": 0,
+            "endTime": 6,
+            "text": "What's your name?",
+            "translation": "Tên bạn là gì?",
+            "_id": "68f36c65d9f25d6bfcfa101c"
+          },
+          {
+            "startTime": 6,
+            "endTime": 12,
+            "text": "My name is John.",
+            "translation": "Tên tôi là John.",
+            "_id": "68f36c65d9f25d6bfcfa101d"
+          },
+          {
+            "startTime": 12,
+            "endTime": 18,
+            "text": "Where are you from?",
+            "translation": "Bạn đến từ đâu?",
+            "_id": "68f36c65d9f25d6bfcfa101e"
+          },
+          {
+            "startTime": 18,
+            "endTime": 24,
+            "text": "I'm from London.",
+            "translation": "Tôi đến từ London.",
+            "_id": "68f36c65d9f25d6bfcfa101f"
+          },
+          {
+            "startTime": 24,
+            "endTime": 30,
+            "text": "How old are you?",
+            "translation": "Bạn bao nhiêu tuổi?",
+            "_id": "68f36c65d9f25d6bfcfa1020"
+          },
+          {
+            "startTime": 30,
+            "endTime": 36,
+            "text": "I'm twenty-five years old.",
+            "translation": "Tôi hai mươi lăm tuổi.",
+            "_id": "68f36c65d9f25d6bfcfa1021"
+          }
+        ],
+        "wordDefinitions": [
+          {
+            "word": "name",
+            "pronunciation": {
+              "us": "/neɪm/",
+              "uk": "/neɪm/"
+            },
+            "definitions": [
+              {
+                "partOfSpeech": "noun",
+                "meaning": "Tên",
+                "example": "What's your name?",
+                "_id": "68f36c65d9f25d6bfcfa1023"
+              }
+            ],
+            "cefrLevel": "A1",
+            "difficulty": "easy",
+            "_id": "68f36c65d9f25d6bfcfa1022"
+          },
+          {
+            "word": "from",
+            "pronunciation": {
+              "us": "/frʌm/",
+              "uk": "/frɒm/"
+            },
+            "definitions": [
+              {
+                "partOfSpeech": "preposition",
+                "meaning": "Từ, đến từ",
+                "example": "I'm from Vietnam.",
+                "_id": "68f36c65d9f25d6bfcfa1025"
+              }
+            ],
+            "cefrLevel": "A1",
+            "difficulty": "easy",
+            "_id": "68f36c65d9f25d6bfcfa1024"
+          }
+        ],
+        "isActive": true,
+        "order": 0,
+        "createdAt": "2025-10-18T10:31:01.618Z",
+        "updatedAt": "2025-10-18T10:31:01.622Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f36c65d9f25d6bfcfa1027",
+        "title": "My Daily Routine",
+        "description": "Learn to describe daily activities",
+        "lesson": "68f36c65d9f25d6bfcfa0ffd",
+        "videoUrl": "https://www.youtube.com/watch?v=kJQP7kiw5Fk",
+        "thumbnailUrl": "https://img.youtube.com/vi/kJQP7kiw5Fk/maxresdefault.jpg",
+        "duration": 300,
+        "subtitles": [
+          {
+            "startTime": 0,
+            "endTime": 8,
+            "text": "I wake up at 7 AM every day.",
+            "translation": "Tôi thức dậy lúc 7 giờ sáng mỗi ngày.",
+            "_id": "68f36c65d9f25d6bfcfa1028"
+          },
+          {
+            "startTime": 8,
+            "endTime": 16,
+            "text": "Then I brush my teeth and have breakfast.",
+            "translation": "Sau đó tôi đánh răng và ăn sáng.",
+            "_id": "68f36c65d9f25d6bfcfa1029"
+          },
+          {
+            "startTime": 16,
+            "endTime": 24,
+            "text": "After breakfast, I go to work.",
+            "translation": "Sau bữa sáng, tôi đi làm.",
+            "_id": "68f36c65d9f25d6bfcfa102a"
+          },
+          {
+            "startTime": 24,
+            "endTime": 32,
+            "text": "I work from 9 AM to 5 PM.",
+            "translation": "Tôi làm việc từ 9 giờ sáng đến 5 giờ chiều.",
+            "_id": "68f36c65d9f25d6bfcfa102b"
+          },
+          {
+            "startTime": 32,
+            "endTime": 40,
+            "text": "I come home at 6 PM.",
+            "translation": "Tôi về nhà lúc 6 giờ chiều.",
+            "_id": "68f36c65d9f25d6bfcfa102c"
+          },
+          {
+            "startTime": 40,
+            "endTime": 48,
+            "text": "I cook dinner for my family.",
+            "translation": "Tôi nấu bữa tối cho gia đình.",
+            "_id": "68f36c65d9f25d6bfcfa102d"
+          }
+        ],
+        "wordDefinitions": [
+          {
+            "word": "routine",
+            "pronunciation": {
+              "us": "/ruˈtin/",
+              "uk": "/ruːˈtiːn/"
+            },
+            "definitions": [
+              {
+                "partOfSpeech": "noun",
+                "meaning": "Thói quen hàng ngày",
+                "example": "My daily routine is very simple.",
+                "_id": "68f36c65d9f25d6bfcfa102f"
+              }
+            ],
+            "cefrLevel": "A2",
+            "difficulty": "medium",
+            "_id": "68f36c65d9f25d6bfcfa102e"
+          },
+          {
+            "word": "breakfast",
+            "pronunciation": {
+              "us": "/ˈbrɛkfəst/",
+              "uk": "/ˈbrɛkfəst/"
+            },
+            "definitions": [
+              {
+                "partOfSpeech": "noun",
+                "meaning": "Bữa sáng",
+                "example": "I have breakfast at 8 AM.",
+                "_id": "68f36c65d9f25d6bfcfa1031"
+              }
+            ],
+            "cefrLevel": "A1",
+            "difficulty": "easy",
+            "_id": "68f36c65d9f25d6bfcfa1030"
+          }
+        ],
+        "isActive": true,
+        "order": 0,
+        "createdAt": "2025-10-18T10:31:01.649Z",
+        "updatedAt": "2025-10-18T10:31:01.653Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f36c65d9f25d6bfcfa1033",
+        "title": "Going to the Restaurant",
+        "description": "Learn restaurant vocabulary and ordering food",
+        "lesson": "68f36c65d9f25d6bfcfa1007",
+        "videoUrl": "https://www.youtube.com/watch?v=YQHsXMglC9A",
+        "thumbnailUrl": "https://img.youtube.com/vi/YQHsXMglC9A/maxresdefault.jpg",
+        "duration": 360,
+        "subtitles": [
+          {
+            "startTime": 0,
+            "endTime": 10,
+            "text": "Good evening, table for two please.",
+            "translation": "Chào buổi tối, cho tôi bàn cho hai người.",
+            "_id": "68f36c65d9f25d6bfcfa1034"
+          },
+          {
+            "startTime": 10,
+            "endTime": 20,
+            "text": "Here's your menu. I'll be back to take your order.",
+            "translation": "Đây là thực đơn. Tôi sẽ quay lại để nhận đơn.",
+            "_id": "68f36c65d9f25d6bfcfa1035"
+          },
+          {
+            "startTime": 20,
+            "endTime": 30,
+            "text": "I'll have the chicken, please.",
+            "translation": "Tôi sẽ lấy món gà.",
+            "_id": "68f36c65d9f25d6bfcfa1036"
+          },
+          {
+            "startTime": 30,
+            "endTime": 40,
+            "text": "And I'd like a salad.",
+            "translation": "Và tôi muốn một món salad.",
+            "_id": "68f36c65d9f25d6bfcfa1037"
+          },
+          {
+            "startTime": 40,
+            "endTime": 50,
+            "text": "Would you like anything to drink?",
+            "translation": "Bạn có muốn uống gì không?",
+            "_id": "68f36c65d9f25d6bfcfa1038"
+          },
+          {
+            "startTime": 50,
+            "endTime": 60,
+            "text": "Yes, I'll have a glass of water.",
+            "translation": "Có, tôi sẽ lấy một ly nước.",
+            "_id": "68f36c65d9f25d6bfcfa1039"
+          }
+        ],
+        "wordDefinitions": [
+          {
+            "word": "restaurant",
+            "pronunciation": {
+              "us": "/ˈrɛstərɑnt/",
+              "uk": "/ˈrɛstrɒnt/"
+            },
+            "definitions": [
+              {
+                "partOfSpeech": "noun",
+                "meaning": "Nhà hàng",
+                "example": "We're going to a nice restaurant tonight.",
+                "_id": "68f36c65d9f25d6bfcfa103b"
+              }
+            ],
+            "cefrLevel": "A2",
+            "difficulty": "medium",
+            "_id": "68f36c65d9f25d6bfcfa103a"
+          },
+          {
+            "word": "menu",
+            "pronunciation": {
+              "us": "/ˈmɛnju/",
+              "uk": "/ˈmɛnjuː/"
+            },
+            "definitions": [
+              {
+                "partOfSpeech": "noun",
+                "meaning": "Thực đơn",
+                "example": "Can I see the menu, please?",
+                "_id": "68f36c65d9f25d6bfcfa103d"
+              }
+            ],
+            "cefrLevel": "A2",
+            "difficulty": "medium",
+            "_id": "68f36c65d9f25d6bfcfa103c"
+          }
+        ],
+        "isActive": true,
+        "order": 0,
+        "createdAt": "2025-10-18T10:31:01.674Z",
+        "updatedAt": "2025-10-18T10:31:01.678Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f37be6d4c71abc6f1379b0",
+        "title": "Sample Video",
+        "description": "This is a sample video for testing",
+        "lesson": "68f37be6d4c71abc6f1379a7",
+        "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+        "thumbnailUrl": "https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg",
+        "duration": 180,
+        "subtitles": [
+          {
+            "startTime": 0,
+            "endTime": 5,
+            "text": "Hello, welcome to our sample video.",
+            "translation": "Xin chào, chào mừng đến với video mẫu của chúng tôi.",
+            "_id": "68f37be6d4c71abc6f1379b1"
+          },
+          {
+            "startTime": 5,
+            "endTime": 10,
+            "text": "This is a test subtitle.",
+            "translation": "Đây là phụ đề thử nghiệm.",
+            "_id": "68f37be6d4c71abc6f1379b2"
+          }
+        ],
+        "wordDefinitions": [
+          {
+            "word": "sample",
+            "pronunciation": {
+              "us": "/ˈsæmpəl/",
+              "uk": "/ˈsɑːmpəl/"
+            },
+            "definitions": [
+              {
+                "partOfSpeech": "noun",
+                "meaning": "Mẫu, ví dụ",
+                "example": "This is a sample text.",
+                "_id": "68f37be6d4c71abc6f1379b4"
+              }
+            ],
+            "cefrLevel": "A1",
+            "difficulty": "easy",
+            "_id": "68f37be6d4c71abc6f1379b3"
+          }
+        ],
+        "isActive": true,
+        "order": 0,
+        "createdAt": "2025-10-18T11:37:10.909Z",
+        "updatedAt": "2025-10-18T11:37:10.912Z",
+        "__v": 0
+      }
+    ],
+    "ranks": [],
+    "badges": [],
+    "userProgress": [
+      {
+        "_id": "68f311f9ab70ee41d99913e9",
+        "userId": "68ee3b46b06de8670a7a81d5",
+        "currentLevel": 1,
+        "currentLesson": null,
+        "completedLessons": [],
+        "totalScore": 0,
+        "streak": 0,
+        "badges": [],
+        "totalStudyTime": 0,
+        "lastActiveDate": "2025-10-18T04:05:13.830Z",
+        "createdAt": "2025-10-18T04:05:13.830Z",
+        "updatedAt": "2025-10-18T04:05:13.839Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f31425ab70ee41d9991402",
+        "userId": "68f3123b6ff01544f592b901",
+        "currentLevel": 1,
+        "currentLesson": null,
+        "completedLessons": [],
+        "totalScore": 0,
+        "streak": 0,
+        "badges": [],
+        "totalStudyTime": 0,
+        "lastActiveDate": "2025-10-18T04:14:29.635Z",
+        "createdAt": "2025-10-18T04:14:29.635Z",
+        "updatedAt": "2025-10-18T04:14:29.636Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3270fd246ebb556239fcd",
+        "userId": "68f314afab70ee41d9991412",
+        "currentLevel": 1,
+        "currentLesson": null,
+        "completedLessons": [],
+        "totalScore": 0,
+        "streak": 0,
+        "badges": [],
+        "totalStudyTime": 0,
+        "lastActiveDate": "2025-10-18T05:35:12.006Z",
+        "createdAt": "2025-10-18T05:35:12.006Z",
+        "updatedAt": "2025-10-18T05:35:12.016Z",
+        "__v": 0
+      },
+      {
+        "_id": "68f3aa21a9ad0e60931e4eed",
+        "userId": "68f37d1ebb934ca409c50ec8",
+        "currentLevel": 1,
+        "currentLesson": "68f36c65d9f25d6bfcfa0fec",
+        "completedLessons": [],
+        "totalScore": 0,
+        "streak": 0,
+        "badges": [],
+        "totalStudyTime": 0,
+        "lastActiveDate": "2025-10-18T14:54:25.659Z",
+        "createdAt": "2025-10-18T14:54:25.659Z",
+        "updatedAt": "2025-10-18T14:54:25.719Z",
+        "__v": 0
+      }
+    ],
+    "lessonResults": [],
+    "quizResults": [],
+    "translations": [],
+    "translationHistory": [],
+    "notifications": [],
+    "levels": []
+  }
+}

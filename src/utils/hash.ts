@@ -1,4 +1,4 @@
-import bcrypt from 'bcrypt';
+import bcrypt from 'bcryptjs';
 
 export async function hashPassword(plain: string) {
   // bcrypt 10 rounds là đủ cho dev

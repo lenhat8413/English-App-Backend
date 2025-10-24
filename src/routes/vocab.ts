@@ -1,11 +1,30 @@
-import { Router } from 'express';
-import { getVocab, createVocab, updateVocab, deleteVocab } from '../controllers/vocabController';
+import express from 'express';
+import {
+  getAllVocabs,
+  getVocabsByLesson,
+  getVocabById,
+  createVocab,
+  updateVocab,
+  deleteVocab,
+  bulkImportVocabs
+} from '../controllers/vocabController';
+import { authMiddleware, allowTeacherOrAdmin } from '../middleware/auth';
 
-const router = Router();
+const router = express.Router();
 
-router.get('/', getVocab);
-router.post('/', createVocab);
-router.put('/:id', updateVocab);
-router.delete('/:id', deleteVocab);
+/**
+ * Public/Student routes
+ */
+router.get('/', authMiddleware, getAllVocabs);
+router.get('/lesson/:lessonId', authMiddleware, getVocabsByLesson);
+router.get('/:id', authMiddleware, getVocabById);
+
+/**
+ * Teacher/Admin routes
+ */
+router.post('/', authMiddleware, allowTeacherOrAdmin, createVocab);
+router.post('/bulk-import', authMiddleware, allowTeacherOrAdmin, bulkImportVocabs);
+router.put('/:id', authMiddleware, allowTeacherOrAdmin, updateVocab);
+router.delete('/:id', authMiddleware, allowTeacherOrAdmin, deleteVocab);
 
 export default router;

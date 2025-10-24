@@ -2,7 +2,7 @@ import mongoose from 'mongoose';
 import dotenv from 'dotenv';
 dotenv.config();
 
-const rawUri = process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/English_db';
+const rawUri = process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/english-app';
 const uri = rawUri.replace('localhost', '127.0.0.1');
 
 export async function connectDB(): Promise<typeof mongoose> {
